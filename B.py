@@ -6,4 +6,4 @@ def print_new(this):
     print(2+2)
 
 def print_hello(this):
-    print("hello world!");
+    print("hello world!")
